@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "note": "의회 공개 기록에서 자동으로 만든 법안 상태. date는 미국 날짜, checked는 마지막으로 확인한 한국 날짜, check가 failed면 그날 확인에 실패해 앞의 값을 둔 것",
  "bills": {
   "s6088": {
@@ -12,7 +12,7 @@
    "law": null,
    "decide_by": "2027-01-01",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr6875": {
@@ -25,7 +25,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr8170": {
@@ -38,7 +38,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr8283": {
@@ -51,7 +51,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8283",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr5853": {
@@ -64,7 +64,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5853",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr3447": {
@@ -77,7 +77,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr11244": {
@@ -90,7 +90,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr8800": {
@@ -103,7 +103,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "s4784": {
@@ -116,7 +116,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr3429": {
@@ -129,7 +129,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3429",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "s555": {
@@ -142,7 +142,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/555",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr5959": {
@@ -155,7 +155,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5959",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   },
   "hr4687": {
@@ -168,7 +168,7 @@
    "law": null,
    "decide_by": null,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4687",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "check": "ok"
   }
  }
